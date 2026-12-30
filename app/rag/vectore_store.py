@@ -33,6 +33,6 @@ class VectorStore:
 
         return self.collection.query(
             query_embeddings=[embedding],
-            n_results=top_k,
+            n_results=actual_count,
             include=["documents", "metadatas", "distances"]
         )

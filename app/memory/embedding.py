@@ -21,6 +21,7 @@ class ResearchEmbedding:
     #     向量化字符串
     def embedding_text(self, text: str):
         return self.embedding_model.embed_query(text)
+
     # 向量化字符列表
     def embedding_documents(self, documents: list[str]):
         return self.embedding_model.embed_documents(documents)

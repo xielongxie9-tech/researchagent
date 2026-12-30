@@ -32,7 +32,7 @@ def is_port_in_use(host: str, port: int) -> bool:
 
 if __name__ == "__main__":
     host = "127.0.0.1"
-    port = 8080
+    port = 8083
 
     if sys.platform == "win32":
         asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
@@ -47,7 +47,7 @@ if __name__ == "__main__":
         print("Stop that application or change the API port in main.py.")
         raise SystemExit(1)
 
-    # 8000 端口由项目使用的 Chroma HTTP 服务占用，API 默认使用 8080。
+    # 8000 端口由项目使用的 Chroma HTTP 服务占用，API 默认使用 8083。
     config = uvicorn.Config(
         "app.main:app",
         host=host,
